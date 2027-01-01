@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2027-01-01",
+    "macrostructure": "Workbench",
+    "theme": "Cobalt",
+    "genre": "modern-minimal",
+    "nav": "N1b",
+    "footer": "Ft2",
+    "enrichment": "none",
+    "brief": "HomeNet Monitor · self-hosted home network telemetry frontend (dashboard, devices, interfaces, traffic, adapters)"
+  }
+]

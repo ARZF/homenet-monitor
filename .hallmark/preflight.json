@@ -1,0 +1,9 @@
+{
+  "date": "2027-01-01",
+  "framework": "none before this build (new frontend/)",
+  "font_stack": null,
+  "palette": null,
+  "motion_library": null,
+  "spacing_scale": null,
+  "notes": "Backend-only repository (Python/FastAPI/SQLAlchemy). No package.json, CSS, tokens or design.md existed; full Hallmark stack introduced in frontend/."
+}
