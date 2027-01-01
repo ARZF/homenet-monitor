@@ -1,0 +1,100 @@
+/* Hallmark · genre: modern-minimal · macrostructure: Workbench · theme: Cobalt
+ * tone: technical · nav: N1b (bordered bar + ⌘K affordance) · footer: Ft2 · enrichment: none
+ * axes: cool light paper · grotesk-sans display · electric cobalt accent
+ * pre-emit critique: P5 H4 E5 S5 R4 V4
+ * contrast: pass (40–41) · nav: N1b · footer: Ft2 · slop: pass (42–45)
+ * honest: pass (46) · chrome: pass (47) · tokens: pass (48) · responsive: pass (49)
+ * icons: pass (30, typography only) · mobile: pass (34, 49, 50–57)
+ */
+@theme {
+  /* Paper: cool engineered near-white, never #fff */
+  --color-paper: oklch(98.5% 0.006 250);
+  --color-paper-2: oklch(96.5% 0.008 250);
+  --color-paper-3: oklch(94% 0.01 250);
+  --color-rule: oklch(89% 0.012 250);
+  --color-rule-2: oklch(82% 0.014 252);
+
+  /* Ink */
+  --color-ink: oklch(24% 0.02 258);
+  --color-ink-2: oklch(34% 0.018 257);
+  --color-muted: oklch(48% 0.016 257);
+  --color-neutral: oklch(62% 0.012 257);
+
+  /* One electric cobalt signal */
+  --color-accent: oklch(58% 0.2 256);
+  --color-accent-strong: oklch(51% 0.2 256);
+  --color-accent-ink: oklch(99% 0.005 250);
+  --color-accent-soft: oklch(95% 0.025 256);
+  --color-focus: oklch(55% 0.2 256);
+
+  /* The one dark graphite beat */
+  --color-graphite: oklch(22% 0.016 260);
+  --color-graphite-2: oklch(27% 0.018 260);
+  --color-graphite-ink: oklch(92% 0.008 250);
+  --color-graphite-muted: oklch(72% 0.012 255);
+  --color-graphite-rule: oklch(36% 0.02 260);
+
+  /* Status signals (always paired with a text label, never colour alone) */
+  --color-ok: oklch(46% 0.11 158);
+  --color-ok-soft: oklch(95% 0.03 158);
+  --color-warn: oklch(50% 0.11 70);
+  --color-warn-soft: oklch(96% 0.035 80);
+  --color-danger: oklch(50% 0.18 25);
+  --color-danger-soft: oklch(96% 0.03 25);
+  --color-unknown: oklch(48% 0.014 257);
+  --color-unknown-soft: oklch(94% 0.01 257);
+
+  /* Type: Space Grotesk display · Inter body · JetBrains Mono data/labels */
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-2xs: 0.625rem;
+  --text-xs: 0.6875rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.3125rem;
+  --text-xl: 1.625rem;
+  --text-2xl: 2.0625rem;
+  --text-3xl: clamp(1.9rem, 2.6vw + 0.6rem, 2.75rem);
+
+  /* Tight technical radii — drawn with a ruler */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  --spacing: 0.25rem;
+}
+
+:root {
+  /* 4pt spacing scale, semantic names */
+  --space-3xs: 0.125rem;
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+
+  --page-max: 78rem;
+  --page-gutter: clamp(1rem, 3vw, 2.5rem);
+
+  /* Named z-index scale */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+}

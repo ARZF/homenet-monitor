@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="6" fill="oklch(22% 0.016 260)" />
+  <rect x="7" y="7" width="5" height="18" fill="oklch(58% 0.2 256)" />
+  <rect x="20" y="7" width="5" height="18" fill="oklch(92% 0.008 250)" />
+  <rect x="12" y="14" width="8" height="4" fill="oklch(92% 0.008 250)" />
+</svg>
